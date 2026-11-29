@@ -20,9 +20,8 @@
 - **Python 3.14** (see `.python-version`); **[uv](https://docs.astral.sh/uv/)** (`uv.lock`, `.venv`)
 - **PostgreSQL + pgvector** — `docker-compose.yml` provides `pgvector/pgvector:pg16`
   - db `pdf_rag`, user `pdf_user`, password `123`, port `5432` (dev defaults; override via env)
-- An **OpenAI-compatible LLM endpoint with a vision-capable model**
-  - default `LLM_BASE_URL = http://localhost:3001/v1` (comment in `src/config.py`: FreeLLMAPI local router on port 3001)
-  - `LLM = "auto"` (`"auto"`, `"auto:fast"`, `"auto:smart"`, a profile, or a model id)
+- An **OpenAI-compatible LLM endpoint with a vision-capable model** — any provider; `LLM_BASE_URL`, `LLM`, and `LLM_API_KEY` are configured in `src/config.py`
+  - `LLM` defaults to `"auto"`; any model id / profile your provider accepts works
 - Local embedding model `BAAI/bge-m3` (downloaded from Hugging Face; optional `HF_TOKEN`)
 
 ## Setup
@@ -37,7 +36,7 @@ uv sync
 #    PG_DATABASE=pdf_rag
 #    PG_USER=pdf_user
 #    PG_PASSWORD=123
-#    LLM_API_KEY=...        # key for your OpenAI-compatible router; default "freellmapi-local"
+#    LLM_API_KEY=...        # key for your LLM provider
 #    HF_TOKEN=...           # optional, Hugging Face
 
 # 3. start PostgreSQL + pgvector
@@ -122,8 +121,8 @@ MaintiDoc/
 |---|---|---|
 | `EMBED_MODEL` | `BAAI/bge-m3` | HuggingFace embedding model |
 | `EMBED_DIM` | `1024` | embedding dimension |
-| `LLM_BASE_URL` | `http://localhost:3001/v1` | OpenAI-compatible router |
-| `LLM_API_KEY` | env `LLM_API_KEY`, `freellmapi-local` | API key |
+| `LLM_BASE_URL` | set in `src/config.py` | OpenAI-compatible base URL; point at any provider |
+| `LLM_API_KEY` | env `LLM_API_KEY`, else a placeholder | API key for your LLM provider |
 | `LLM` / `VLM` | `auto` | model id / profile |
 | `PG_*` | `localhost`/`5432`/`pdf_rag`/`pdf_user`/env `PG_PASSWORD` | PostgreSQL connection |
 | `TABLE_NAME` | `docling_nodes` | pgvector table (→ `data_docling_nodes`) |
