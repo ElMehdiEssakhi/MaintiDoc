@@ -1,0 +1,51 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+wheels/
+*.egg-info/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Test / lint caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ---------- Environment / secrets ----------
+.env
+.env.*
+!.env.example
+# ---------- inputs ----------
+documents/
+
+# ---------- Project outputs (generated) ----------
+# Extraction / indexing artifacts
+unstructured_out/
+docling_out/
+extracted/
+indexing/output/
+indexing/data/
+indexing/unstructured_out/
+indexing/docling_out/
+src/data/images/
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db

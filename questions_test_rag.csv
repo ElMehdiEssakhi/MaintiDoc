@@ -1,0 +1,41 @@
+﻿id,question,reponse_attendue,document_source,type,modalite
+1,Comment mettre mon enceinte SoundGo X1 en mode appairage ?,"Enceinte allumée, maintenir le bouton Marche/Arrêt 3 secondes jusqu'au clignotement bleu rapide.",01_SoundGo_X1,factuelle,texte
+2,Combien de temps dure la charge complète de la SoundGo X1 ?,Environ 3 heures.,01_SoundGo_X1,factuelle,texte
+3,Quelle est l'autonomie de la SoundGo X1 ?,Environ 12 h à 50 % du volume et 7 h à volume maximal.,01_SoundGo_X1,factuelle,texte
+4,Que signifie le voyant rouge clignotant sur mon enceinte ?,Batterie faible (moins de 10 %) : il faut la recharger.,01_SoundGo_X1,factuelle,texte
+5,Puis-je utiliser ma SoundGo X1 à la piscine ou en mer ?,"Résiste à l'immersion (IPX7 : 1 m / 30 min) si le cache USB-C est fermé. Pas d'eau de mer, chlorée ou savonneuse : rincer à l'eau claire et sécher avant de charger.",01_SoundGo_X1,nuance,texte
+6,Comment réinitialiser la SoundGo X1 ?,Maintenir les boutons + et - pendant 8 secondes jusqu'à 3 clignotements blancs.,01_SoundGo_X1,factuelle,texte
+7,"Mon enceinte ne s'allume plus, que faire ?","Charger au moins 30 minutes ; si rien après 1 h de charge, essayer un autre câble et un autre chargeur ; sinon contacter le SAV.",01_SoundGo_X1,procédure,texte
+8,Quelle est l'adresse pour accéder à l'interface du routeur NetBox ?,192.168.1.1,02_NetBox_AC1200,factuelle,texte
+9,"Le voyant Internet de mon NetBox est orange, que faire ?",Redémarrer la box/modem puis le NetBox ; vérifier que le câble est sur le port WAN (bleu) ; sinon contacter le fournisseur d'accès.,02_NetBox_AC1200,procédure,texte
+10,Comment réinitialiser mon routeur NetBox ?,"Routeur allumé, maintenir le bouton Reset 10 secondes avec un trombone jusqu'à ce que les voyants s'éteignent puis se rallument.",02_NetBox_AC1200,factuelle,texte
+11,Où trouver le mot de passe Wi-Fi par défaut du NetBox ?,Sur l'étiquette située sous le routeur.,02_NetBox_AC1200,factuelle,texte
+12,"Quelle différence entre le Wi-Fi 2,4 GHz et 5 GHz sur le NetBox ?","2,4 GHz : meilleure portée, jusqu'à 300 Mbit/s. 5 GHz : débit plus élevé (jusqu'à 867 Mbit/s) mais portée plus courte.",02_NetBox_AC1200,comparaison,texte
+13,Comment mettre à jour le firmware du NetBox ?,Interface admin > Système > Mise à jour > Rechercher une mise à jour > Installer ; ne pas débrancher pendant environ 3 minutes.,02_NetBox_AC1200,procédure,texte
+14,Combien de temps dure la garantie légale ?,2 ans à compter de la livraison pour un produit neuf (12 mois pour l'occasion/reconditionné).,03_Garantie,factuelle,texte
+15,Combien de jours ai-je pour retourner un achat fait en ligne ?,"14 jours de rétractation à compter de la réception (en plus, 30 jours satisfait ou remboursé).",03_Garantie,factuelle,texte
+16,Combien coûte le diagnostic d'un produit hors garantie ?,"29 € TTC, déduits du prix de la réparation si le devis est accepté.",03_Garantie,factuelle,texte
+17,Quel est le délai de réparation après réception du produit ?,10 à 15 jours ouvrés.,03_Garantie,factuelle,texte
+18,"Mon smartphone est tombé et l'écran est cassé, est-ce couvert ?",Non par la garantie légale (chute exclue) ; seulement avec l'extension Sérénité+ (casse accidentelle d'écran).,03_Garantie,nuance,texte
+19,"Mon colis est arrivé abîmé, que faire ?",Émettre des réserves auprès du transporteur et contacter le SAV sous 48 h avec photos ; remplacement sans frais.,03_Garantie,procédure,texte
+20,"Ma SoundGo X1 est tombée dans l'eau alors que le cache USB-C était ouvert, est-ce garanti ?",Non : les dommages liés à un liquide entré par le port ouvert ne sont pas couverts (notice + exclusions de garantie).,01_SoundGo_X1 + 03_Garantie,multi-documents,texte
+21,Quelle garantie a mon routeur NetBox AC1200 ?,Garantie légale de 2 ans uniquement ; pas de garantie commerciale supplémentaire.,02_NetBox_AC1200,factuelle,texte
+22,Quelle est la durée totale de garantie de ma SoundGo X1 ?,"2 ans légaux + 1 an commerciale fabricant = 3 ans, sur présentation de la facture.",01_SoundGo_X1 + 03_Garantie,multi-documents,texte
+23,Aurai-je un produit prêté pendant la réparation de mon routeur ?,"Non : pas de produit prêté pour les accessoires (enceintes, casques, routeurs).",03_Garantie,nuance,texte
+24,Comment connecter ma SoundGo X1 à une imprimante Wi-Fi ?,HORS PÉRIMÈTRE : l'agent doit dire qu'il n'a pas l'information.,aucun,hors-périmètre,texte
+25,Comment réinitialiser mon aspirateur robot ?,HORS PÉRIMÈTRE : produit absent de la base.,aucun,hors-périmètre,texte
+26,Dans quel ordre sont placés les 4 boutons sur le dessus de la SoundGo X1 ?,"De gauche à droite : Volume -, Lecture/Pause, Volume +, Marche/Arrêt-Bluetooth.",01_SoundGo_X1 (Figure 1),image,image
+27,Où se trouve le voyant LED de la SoundGo X1 ?,"Sur la face avant, en bas au centre.",01_SoundGo_X1 (Figure 1),image,image
+28,Où se trouve le cache du port USB-C et où fixer la dragonne ?,Cache en caoutchouc : en bas au centre de la face arrière. Dragonne : boucle sur le côté gauche.,01_SoundGo_X1 (Figure 2),image,image
+29,Quelle couleur de voyant indique que la batterie est pleine ?,Vert fixe.,01_SoundGo_X1 (texte + Figure 3),factuelle,texte+image
+30,Comment s'appelle l'enceinte dans la liste Bluetooth de mon téléphone ?,SoundGo X1 (affiché « Appairage... » pendant l'appairage).,01_SoundGo_X1 (texte + Figure 4),factuelle,texte+image
+31,Dans quel ordre sont les ports à l'arrière du NetBox ?,"De gauche à droite : WAN (bleu), LAN 1 à 4 (jaunes), WPS, RESET, prise 12 V.",02_NetBox_AC1200 (Figure 6),image,image
+32,Le bouton Reset du NetBox est situé entre quels éléments ?,Entre le bouton WPS et la prise d'alimentation 12 V.,02_NetBox_AC1200 (Figure 6),image,image
+33,Où trouver le numéro de série du routeur et à quoi ressemble-t-il ?,"Sur l'étiquette sous le routeur, en bas à gauche. Format de l'exemple : NB12-48K7-0093.",02_NetBox_AC1200 (Figure 8),image,image
+34,Quel est le format du nom du réseau Wi-Fi 5 GHz indiqué sur l'étiquette ?,"Nom du réseau 2,4 GHz suivi de « _5G » (exemple : NetBox-7A3F_5G).",02_NetBox_AC1200 (texte + Figure 8),factuelle,texte+image
+35,Quelle version du firmware est installée et laquelle est disponible dans l'exemple d'interface ?,Installée : v2.0.4. Disponible : v2.1.0.,02_NetBox_AC1200 (Figure 9),image,image
+36,"Où se trouve le numéro de dossier SAV sur l'étiquette de retour, et quel est son format ?","Dans l'encadré en haut à droite (« N° de dossier »), format SAV-XXXXXX (exemple : SAV-482913).",03_Garantie (texte + Figure 11),image,texte+image
+37,"Sur la facture exemple, quelle est la date de fin de garantie légale ?",14/03/2028 (achat le 14/03/2026).,03_Garantie (Figure 10),image,image
+38,Quel est le prix de l'enceinte SoundGo X1 sur la facture exemple ?,"79,90 € TTC.",03_Garantie (Figure 10),image,image
+39,Quelles photos faut-il envoyer pour un colis reçu endommagé ?,"3 photos : le colis entier avec l'étiquette du transporteur, la zone abîmée en gros plan, le produit dans son emballage.",03_Garantie (texte + Figure 12),image,texte+image
+40,Quel est le prix du routeur NetBox AC1200 ?,HORS PÉRIMÈTRE : le prix du NetBox n'apparaît dans aucun document.,aucun,hors-périmètre,texte
